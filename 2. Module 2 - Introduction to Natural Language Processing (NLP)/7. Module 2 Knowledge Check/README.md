@@ -1,10 +1,10 @@
 # Module 2 Knowledge Check
 
 1. **Which statement describes the relationship between natural language processing (NLP) and machine learning (ML)?**
-    - [ ] NLP is a specific type of ML problem.
+    - [x] NLP is a specific type of ML problem.
     - [ ] ML and NLP are synonymous.
     - [ ] NLP and ML are both types of artificial intelligence, but they have no other relationship between them.
-    - [x] ML is a requirement for solving NLP problems.
+    - [ ] ML is a requirement for solving NLP problems.
 
 2. **Which task is completed in the collect and label data phase of the machine learning (ML) pipeline?**
     - [ ] Sentiment analysis
